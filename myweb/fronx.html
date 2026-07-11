@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maruti Suzuki Fronx</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    min-height:100vh;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    color:#ffd700;
+    margin-bottom:10px;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.car-section{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+    align-items:center;
+}
+
+.image-box{
+    flex:1;
+    min-width:300px;
+}
+
+.image-box img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(255,255,255,0.3);
+    transition:0.4s;
+}
+
+.image-box img:hover{
+    transform:scale(1.03);
+}
+
+.info-box{
+    flex:1;
+    min-width:300px;
+}
+
+.price{
+    font-size:28px;
+    color:#00ff88;
+    margin:15px 0;
+}
+
+.features{
+    margin-top:20px;
+}
+
+.features li{
+    margin:10px 0;
+}
+
+.specs{
+    margin-top:40px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th,td{
+    padding:15px;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+th{
+    background:rgba(255,255,255,0.2);
+}
+
+.gallery{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-top:15px;
+}
+
+.gallery img{
+    width:120px;
+    height:80px;
+    object-fit:cover;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.1);
+}
+
+.btn,
+.buy-btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#00c853;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover,
+.buy-btn:hover{
+    background:#009624;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>🚙 Maruti Suzuki Fronx</h1>
+    <p>Bold, Stylish & Feature-Packed SUV</p>
+</header>
+
+<div class="container">
+
+<div class="car-section">
+
+    <div class="image-box">
+        <img id="mainImage" src="fronx.jpg" alt="Maruti Suzuki Fronx">
+
+        <div class="gallery">
+            <img src="fronx.jpg" onclick="changeImage(this.src)">
+            <img src="fronxengine.jpg" onclick="changeImage(this.src)">
+            <img src="fronxinterior.jpg" onclick="changeImage(this.src)">
+        </div>
+    </div>
+
+    <div class="info-box">
+
+        <h2>Overview</h2>
+
+        <p>
+            The Maruti Suzuki Fronx is a premium compact SUV with
+            bold styling, advanced technology, powerful engine options,
+            and excellent fuel efficiency. It offers a comfortable
+            driving experience for both city and highway journeys.
+        </p>
+
+        <div class="price">
+            ₹7.54 - ₹13.06 Lakh*
+        </div>
+
+        <a href="https://www.marutisuzuki.com/fronx" target="_blank" class="buy-btn">
+            🚙 Buy Now
+        </a>
+
+        <h3 style="margin-top:25px;">Main Features</h3>
+
+        <ul class="features">
+            <li>✅ 1.2L Petrol & 1.0L Boosterjet Turbo Engine</li>
+            <li>✅ 6-Speed Automatic & 5-Speed Manual</li>
+            <li>✅ 9-inch SmartPlay Pro+ Touchscreen</li>
+            <li>✅ Wireless Android Auto & Apple CarPlay</li>
+            <li>✅ 360° Camera</li>
+            <li>✅ Head-Up Display (HUD)</li>
+            <li>✅ 6 Airbags</li>
+            <li>✅ LED DRLs & Connected Tail Lamps</li>
+        </ul>
+
+    </div>
+
+</div>
+
+<div class="specs">
+
+<h2>Specifications</h2>
+
+<table>
+
+<tr>
+<th>Specification</th>
+<th>Details</th>
+</tr>
+
+<tr>
+<td>Engine</td>
+<td>1197 cc Petrol / 998 cc Turbo Petrol</td>
+</tr>
+
+<tr>
+<td>Power</td>
+<td>90 PS / 100 PS</td>
+</tr>
+
+<tr>
+<td>Torque</td>
+<td>113 Nm / 147.6 Nm</td>
+</tr>
+
+<tr>
+<td>Mileage</td>
+<td>21.8 – 28.5 km/l</td>
+</tr>
+
+<tr>
+<td>Transmission</td>
+<td>5-Speed MT / AMT / 6-Speed AT</td>
+</tr>
+
+<tr>
+<td>Fuel Tank</td>
+<td>37 Litres</td>
+</tr>
+
+<tr>
+<td>Seating Capacity</td>
+<td>5 Persons</td>
+</tr>
+
+<tr>
+<td>Boot Space</td>
+<td>308 Litres</td>
+</tr>
+
+</table>
+
+<a href="index.html" class="btn">⬅ Back to Cars List</a>
+
+</div>
+
+</div>
+
+<script>
+function changeImage(src){
+    document.getElementById("mainImage").src = src;
+}
+</script>
+
+</body>
+</html>
